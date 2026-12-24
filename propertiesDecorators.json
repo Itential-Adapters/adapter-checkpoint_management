@@ -14,5 +14,81 @@
   {
     "type": "encryption",
     "pointer": "/mongo/password"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/proxy/password"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/gatewayRouting/proxy/password"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/authentication/aws_secret_key"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/authentication/aws_session_token"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/apikey"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/auth/accessToken"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/auth/clientSecret"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/auth/pass"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/auth/privateKey"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/auth/refreshToken"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/authentication/accessToken"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/authentication/apiKey"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/authentication/clientSecret"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/authentication/configureGtoken/key"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/authentication/org_token"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/client/sasl/oauth/clientSecret"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/client/sasl/password"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/credentials/passwd"
+  },
+  {
+    "type": "encryption",
+    "pointer": "/authentication/clientToken"
   }
 ]
