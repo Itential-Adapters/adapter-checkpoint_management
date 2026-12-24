@@ -1,4 +1,12 @@
 
+## 1.0.14 [12-24-2026]
+
+* Changes made at 2026.12.23_14:21PM
+
+See merge request itentialopensource/adapters/adapter-checkpoint_management!66
+
+---
+
 ## 1.0.13 [11-02-2026]
 
 * Changes made at 2026.10.30_10:49AM
